@@ -6,7 +6,7 @@ The model is trained on a triplet loss. This means, that always three samples fr
 
 
 
-![]( tl_rnn/images/Model_Structure.png)
+![](github.com/vamosi/tl_rnn/images/Model_Structure.png)
 
 
 
